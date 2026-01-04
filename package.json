@@ -1,0 +1,44 @@
+{
+  "name": "prisma-extension-randomy",
+  "version": "0.1.1",
+  "description": "Prisma extension for random record selection with PostgreSQL & SQLite support",
+  "keywords": [
+    "prisma",
+    "random",
+    "postgresql",
+    "sqlite",
+    "order-by-random",
+    "find",
+    "extension",
+    "database"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/FiFou1165/prisma-extension-randomy"
+  },
+  "homepage": "https://github.com/fifou1165/prisma-extension-randomy#readme",
+  "license": "ISC",
+  "author": "fifou1165",
+  "type": "module",
+  "types": "./lib/index.d.ts",
+  "files": [
+    "lib/**/*",
+    "README.md",
+    "LICENSE"
+  ],
+  "main": "./lib/index.js",
+  "scripts": {
+    "build": "tsc"
+  },
+  "peerDependencies": {
+    "@prisma/client": "latest"
+  },
+  "devDependencies": {
+    "@prisma/client": "latest",
+    "@types/node": "^25.0.3",
+    "@types/pg": "^8.16.0",
+    "prisma": "^7.2.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}
